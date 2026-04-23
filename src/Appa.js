@@ -33,7 +33,7 @@ const Appa = () => {
   
   // UI States
   const [message, setMessage] = useState({ text: '', type: '' });
-  const [showConsentForm, setShowConsentForm] = useState(false);
+  // const [showConsentForm, setShowConsentForm] = useState(false);
   const [selectedPatient, setSelectedPatient] = useState(null);
   const [sharedMode, setSharedMode] = useState(false);
   const [sharedPatient, setSharedPatient] = useState(null);
@@ -69,7 +69,7 @@ const Appa = () => {
           console.log('Patient found:', patient);
           setSharedMode(true);
           setSharedPatient(patient);
-          setShowConsentForm(true);
+          // setShowConsentForm(true);
           setConsentForm(prev => ({ ...prev, patientMrNo: patientId }));
         } else {
           console.log('Patient not found in loaded data');
@@ -92,7 +92,7 @@ const Appa = () => {
         console.log('Patient found after load:', patient);
         setSharedMode(true);
         setSharedPatient(patient);
-        setShowConsentForm(true);
+        // setShowConsentForm(true);
         setConsentForm(prev => ({ ...prev, patientMrNo: pendingConsentMR }));
         setMessage({ text: `📋 Consent form for ${patient.name}. Please verify your information.`, type: 'info' });
         setPendingConsentMR(null);
@@ -327,7 +327,7 @@ const Appa = () => {
       passkeyId: '',
       passkeyPublicKey: ''
     });
-    setShowConsentForm(false);
+    // setShowConsentForm(false);
     setConsentSuccess(false);
     setSharedMode(false);
     setSharedPatient(null);
